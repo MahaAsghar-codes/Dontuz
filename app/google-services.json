@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184281842051",
+    "project_id": "dontuz",
+    "storage_bucket": "dontuz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184281842051:android:bb5a9c32b0b8aaba6736b6",
+        "android_client_info": {
+          "package_name": "com.maha.dontuz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWwniu9ct5fEMdnoT3QQsVbBwBwz6Y2pE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
